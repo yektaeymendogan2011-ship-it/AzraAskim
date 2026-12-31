@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sana, sevgilim ♡</title>
+<style>
+:root{--wine:#682b3b;--rose:#b66b78;--cream:#fbf4ec;--ink:#3d2930;--muted:#806b70}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#9c6872 .7px,transparent .7px);background-size:13px 13px}.wrap{position:relative;max-width:760px;margin:auto;padding:28px 20px 70px}.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:45px 8px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--rose)}h1{font-size:clamp(48px,10vw,82px);font-weight:normal;line-height:.98;margin:24px 0 18px;color:var(--wine)}.hero p{font-style:italic;color:var(--muted);font-size:18px;max-width:420px;line-height:1.6}.heart{font-size:26px;color:var(--rose);margin:15px}.btn{border:1px solid var(--wine);background:var(--wine);color:#fff8f2;padding:14px 23px;border-radius:30px;font:12px Arial,sans-serif;letter-spacing:1px;cursor:pointer;margin-top:22px}.btn.secondary{background:transparent;color:var(--wine)}.section{display:none;padding:58px 0 38px;border-top:1px solid #dec9c8;animation:rise .7s ease}.section.show{display:block}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.number{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--rose);text-align:center}.section h2{text-align:center;font-size:clamp(32px,7vw,48px);font-weight:normal;color:var(--wine);margin:13px 0 28px}.letter{background:#fffaf4;border:1px solid #eadbd3;padding:clamp(22px,6vw,42px);box-shadow:0 12px 35px #6a35400d;line-height:1.95;font-size:18px;white-space:pre-wrap}.letter .sign{color:var(--wine);font-style:italic;text-align:right;margin-top:25px}.hint{text-align:center;color:var(--muted);font:12px Arial,sans-serif;line-height:1.6;margin:18px 0}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.photo{aspect-ratio:3/4;min-height:0;background:#eadbd3;border:1px solid #dec9c8;border-radius:15px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#896e73;box-shadow:0 8px 22px #6a354012}.photo img{width:100%;height:100%;object-fit:cover;object-position:center;position:absolute;inset:0}.photo span{padding:12px;font:12px Arial,sans-serif;line-height:1.6}.photo span{padding:18px;font:12px Arial,sans-serif;line-height:1.6}.photo input{position:absolute;inset:0;opacity:0;cursor:pointer}.songbox{background:#fffaf4;padding:25px;border:1px solid #eadbd3;text-align:center}.songbox p{color:var(--muted);line-height:1.6}.songbox input{width:100%;padding:13px;border:1px solid #d8c3c2;background:#fff;color:var(--ink);font:14px Arial,sans-serif;border-radius:8px;margin-top:12px}.spotify{width:100%;height:152px;border:0;border-radius:12px;margin-top:18px;display:none}.end{text-align:center;padding:65px 10px 25px;color:var(--wine)}.end strong{font-size:30px;font-weight:normal}.end p{color:var(--muted);font-style:italic}.progress{height:2px;background:#eadbd3;margin:18px 0 0}.progress i{display:block;height:2px;background:var(--rose);width:0;transition:width .5s}
+@media(max-width:480px){.wrap{padding-inline:16px}.gallery{gap:9px}.photo{aspect-ratio:3/4;border-radius:12px}.letter{font-size:16px}}@media(min-width:600px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+
+/* Daha sinematik açılış ve romantik hareketler */
+body{background:radial-gradient(ellipse at 50% 5%,#fff8f0 0%,#f6e8e2 48%,#ead5d3 100%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:linear-gradient(120deg,transparent 35%,#fff8f233 50%,transparent 65%);background-size:220% 100%;animation:shine 9s linear infinite}
+.wrap{z-index:1}.hero{position:relative;min-height:86vh;overflow:hidden}.hero:before,.hero:after{content:"✦";position:absolute;color:#bd7b88;font-size:22px;opacity:.55;animation:float 5s ease-in-out infinite}.hero:before{top:17%;left:12%}.hero:after{right:12%;bottom:19%;animation-delay:1.5s}
+h1{text-shadow:0 8px 28px #682b3b20;animation:fadeUp 1.2s both}.hero .eyebrow,.hero p,.hero .heart,.hero .btn{animation:fadeUp 1.2s both}.hero p{animation-delay:.25s}.hero .heart{animation-delay:.45s}.hero .btn{animation-delay:.65s}.btn{box-shadow:0 8px 22px #682b3b25;transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #682b3b35}
+.section{border-top:1px solid #d9bfc0}.letter,.songbox{box-shadow:0 18px 45px #682b3b12;border-radius:5px}.photo{border-radius:5px;box-shadow:0 8px 22px #682b3b12;transition:transform .3s,box-shadow .3s}.photo:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:0 14px 28px #682b3b20}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(18deg)}}@keyframes shine{0%{background-position:200% 0}100%{background-position:-200% 0}}
+#lockscreen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at 50% 35%,#8c4658 0%,#4c202e 60%,#26131c 100%);color:#fff8f2;text-align:center;overflow:hidden}
+#lockscreen:before{content:"";position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg,#ffffff08 0deg 1deg,transparent 1deg 15deg);animation:spin 80s linear infinite}#lockscreen:after{content:"♡     ✦     ♡";position:absolute;bottom:8%;left:0;right:0;text-align:center;letter-spacing:22px;color:#f6cbd5aa;font-size:18px;animation:float 5s ease-in-out infinite}
+.lock-card{position:relative;width:min(100%,430px);padding:42px 28px;border:1px solid #f5d9df55;border-radius:22px;background:linear-gradient(145deg,#fffaf41c,#fffaf408);backdrop-filter:blur(12px);box-shadow:0 25px 90px #16070d66;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) both}
+.lock-heart{font-size:42px;color:#ffd6df;text-shadow:0 0 25px #ffb4c8;animation:pulse 2s infinite}.lock-card h2{font-size:36px;font-weight:normal;margin:14px 0 8px}.lock-card p{color:#f0d9de;line-height:1.7;font-size:15px}.lock-card input{width:100%;margin-top:18px;padding:15px 17px;border:1px solid #f2d4dc88;border-radius:30px;background:#fffaf21a;color:white;text-align:center;font-size:17px;outline:none}.lock-card input::placeholder{color:#e8cbd2}.lock-card button{margin-top:14px;border:0;border-radius:30px;padding:14px 28px;background:#f7dce2;color:#682b3b;font-weight:bold;letter-spacing:1px;cursor:pointer}.lock-error{min-height:20px;color:#ffd4dc;font:13px Arial,sans-serif;margin-top:12px}.tiny{font:10px Arial,sans-serif;letter-spacing:3px;color:#e8cbd2;margin-top:22px}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes cardIn{from{opacity:0;transform:translateY(30px) scale(.94)}to{opacity:1;transform:none}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+#lockscreen.unlocked{animation:unlock .9s forwards;pointer-events:none}@keyframes unlock{to{opacity:0;visibility:hidden;transform:scale(1.08)}}
+@media(max-width:480px){.lock-card{padding:34px 22px}.lock-card h2{font-size:31px}}
+
+/* Scroll boyunca sinematik ve katmanlı efektler */
+:root{scroll-padding-top:24px}
+body{overflow-x:hidden}
+.wrap:before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 28%,#d99aa51c,transparent 23%),radial-gradient(circle at 88% 70%,#a95b711c,transparent 25%)}
+.section.show{animation:sectionEnter 1s cubic-bezier(.18,.75,.25,1) both}
+.section.show .number{animation:softGlow 2.8s ease-in-out infinite alternate}
+.section.show h2{animation:headingIn .9s .12s both}
+.section.show .letter,.section.show .gallery,.section.show .songbox,.section.show .end{animation:cardFloatIn 1s .25s both}
+.section.show .btn{animation:buttonIn .8s .42s both}
+@keyframes sectionEnter{from{opacity:0;transform:translateY(55px) scale(.975);filter:blur(7px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes headingIn{from{opacity:0;letter-spacing:8px;transform:translateY(18px)}to{opacity:1;letter-spacing:normal;transform:none}}
+@keyframes cardFloatIn{from{opacity:0;transform:translateY(28px) rotateX(5deg)}to{opacity:1;transform:none}}
+@keyframes buttonIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@keyframes softGlow{from{text-shadow:0 0 0 #b66b7800}to{text-shadow:0 0 14px #b66b7866}}
+.photo{transform:translateY(0);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.photo:nth-child(even){transform:translateY(13px) rotate(1deg)}.photo:nth-child(odd){transform:translateY(-5px) rotate(-.7deg)}
+.photo:hover{transform:translateY(-8px) rotate(0) scale(1.025)}
+.letter{position:relative;background:linear-gradient(135deg,#fffdf8,#fff5ed);border-radius:3px 14px 3px 14px}
+.letter:before{content:"♡";position:absolute;right:18px;top:8px;color:#c78b91;font-size:23px;opacity:.55}
+.songbox{border-radius:18px;background:linear-gradient(145deg,#fffaf4,#f5e6e2);position:relative;overflow:hidden}
+.songbox:after{content:"♫";position:absolute;right:14px;bottom:-35px;font-size:120px;color:#b66b780d;pointer-events:none}
+.btn{position:relative;overflow:hidden}.btn:after{content:"";position:absolute;top:-50%;left:-80%;width:45%;height:200%;background:#ffffff35;transform:rotate(25deg);transition:left .65s}.btn:hover:after{left:140%}
+#sparkles{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.spark{position:absolute;bottom:-30px;color:#b66b78;opacity:0;animation:floatUp linear forwards;text-shadow:0 0 12px #d69aa8}
+@keyframes floatUp{0%{opacity:0;transform:translateY(0) rotate(0) scale(.6)}15%{opacity:.7}85%{opacity:.55}100%{opacity:0;transform:translateY(-110vh) rotate(220deg) scale(1.2)}}
+.scroll-note{font:10px Arial,sans-serif;letter-spacing:3px;color:#a77a80;margin-top:38px;animation:bob 2s infinite}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(7px);opacity:1}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Yeni tema: gece gökyüzü, ay ışığı ve lavanta */
+:root{--wine:#c8b8ff;--rose:#a99be8;--cream:#090d20;--ink:#f2efff;--muted:#b9b4d4}
+html{background:#090d20}
+body{color:var(--ink);background:radial-gradient(ellipse at 50% -10%,#35305f 0%,#171b3a 36%,#090d20 78%,#070a17 100%)}
+body:before{opacity:.22;background-image:radial-gradient(#d9d1ff .7px,transparent .8px);background-size:31px 31px}
+body:after{background:linear-gradient(120deg,transparent 30%,#c9c1ff12 50%,transparent 70%);background-size:220% 100%}
+.top{color:#c0badc}.hero{min-height:88vh}.eyebrow,.number{color:#c4b7ff}
+h1,.section h2,.end{color:#e3dcff;text-shadow:0 0 34px #a99be833}
+.hero p,.hint,.end p{color:#bdb9d7}.heart{color:#d6caff;text-shadow:0 0 18px #b8aaff99}
+.btn{background:linear-gradient(135deg,#b5a6f4,#766bb9);border:1px solid #d9d0ff;color:#11132c;box-shadow:0 8px 30px #9c8de633;font-weight:bold}
+.btn.secondary{background:transparent;color:#e5deff}.btn:hover{box-shadow:0 12px 34px #b8aaff55}
+.section{border-top:1px solid #aaa0d044}.letter,.songbox{color:#eeeaff;background:linear-gradient(145deg,#242747ed,#171c38f2);border:1px solid #bcb2ff35;box-shadow:0 20px 60px #03051588;border-radius:18px}
+.letter:before{color:#d3c8ff}.letter .sign{color:#d7ccff}
+.photo{background:linear-gradient(145deg,#34345c,#1b2142);border:1px solid #bcb2ff55;color:#d9d1ff;box-shadow:0 12px 30px #03051577;border-radius:14px}
+.songbox{background:linear-gradient(145deg,#28294e,#171c38)}.songbox input{background:#0d1230;color:#f5f1ff;border:1px solid #aaa0d077}.songbox input::placeholder{color:#a9a4c8}
+.progress{background:#29294b}.progress i{background:linear-gradient(90deg,#8d80d7,#e1d7ff)}
+.scroll-note{color:#c2b8f0}.photo:nth-child(even){transform:translateY(13px) rotate(1deg)}
+#lockscreen{background:radial-gradient(ellipse at 50% 28%,#55518d 0%,#25284e 42%,#0b1026 100%);color:#f5f1ff}
+#lockscreen:before{background:repeating-conic-gradient(from 0deg,#dcd5ff0b 0deg 1deg,transparent 1deg 15deg)}
+#lockscreen:after{color:#e0d8ff99}.lock-card{background:linear-gradient(145deg,#ffffff20,#ffffff08);border:1px solid #d8d0ff66;box-shadow:0 25px 100px #02051499}
+.lock-heart{color:#e3dcff;text-shadow:0 0 28px #c5b8ff}.lock-card h2{color:#f1edff}.lock-card p{color:#d3cee9}.lock-card input{background:#101632aa;border-color:#d8d0ff88;color:#fff}.lock-card input::placeholder{color:#c5c0df}.lock-card button{background:linear-gradient(135deg,#e4ddff,#aaa0e6);color:#171832}.tiny{color:#d0c9f2}.lock-error{color:#ffdce9}
+.spark{color:#d6ccff;text-shadow:0 0 15px #c3b6ff}
+@media(prefers-reduced-motion:reduce){.spark{display:none}}
+
+
+/* AZRA'NIN SEVDİĞİ TEMA: BORDO + MİNİK KEDİ DETAYLARI */
+:root{--wine:#57172d;--rose:#bd7188;--cream:#f7edf0;--ink:#351b27;--muted:#876875}
+body{background:radial-gradient(ellipse at 50% 0%,#71304a 0%,#351522 48%,#1d101b 100%);color:#f9eaf0}
+body:before{opacity:.22;background-image:radial-gradient(#f4c6d5 0.65px,transparent .8px);background-size:17px 17px}
+body:after{background:linear-gradient(120deg,transparent 35%,#f7dce21c 50%,transparent 65%);background-size:220% 100%}
+.wrap:before{background:radial-gradient(circle at 12% 28%,#d98ca51f,transparent 23%),radial-gradient(circle at 88% 70%,#a72d591f,transparent 25%)}
+.top,.hero p,.hint,.scroll-note{color:#d9b9c5}
+.eyebrow,.number{color:#e4a6bb}
+h1,.section h2,.end{color:#ffe8ef}
+.heart{color:#f1a9c0;text-shadow:0 0 22px #d85d8a66}
+.btn{background:linear-gradient(135deg,#8d294b,#57172d);border-color:#d68ba5;color:#fff4f7;box-shadow:0 9px 28px #09050b66}
+.btn.secondary{background:transparent;color:#ffe8ef}
+.section{border-top:1px solid #a85c7766}
+.letter,.songbox{background:linear-gradient(145deg,#fff7f8,#f4e4e9);color:#402331;border:1px solid #e7bdca;box-shadow:0 18px 48px #09050b55}
+.letter:before{color:#a33c60}
+.songbox p{color:#795464}
+.songbox input{background:#fffafb;border-color:#d7aaba;color:#402331}
+.photo{background:linear-gradient(145deg,#71304a,#351522);border:1px solid #bd7188;color:#f7dce5;box-shadow:0 12px 30px #09050b66}
+.progress{background:#52263a}.progress i{background:linear-gradient(90deg,#b83d68,#f1b4c7)}
+#lockscreen{background:radial-gradient(ellipse at 50% 28%,#8d3454 0%,#4a1a30 48%,#1b101b 100%)}
+#lockscreen:before{background:repeating-conic-gradient(from 0deg,#f5d5df0b 0deg 1deg,transparent 1deg 15deg)}
+#lockscreen:after{content:"🐾　　 ♡　　 🐾";letter-spacing:12px;color:#f5c4d399}
+.lock-card{background:linear-gradient(145deg,#fff1f51c,#fff1f508);border:1px solid #e9a9bd77;box-shadow:0 25px 100px #10050b99}
+.lock-heart{color:#ffc2d4;text-shadow:0 0 28px #ff8eb4}
+.lock-card h2{color:#fff0f4}.lock-card p{color:#f0ced9}
+.lock-card input{background:#24101dbb;border-color:#e6a6bd99;color:#fff}
+.lock-card button{background:linear-gradient(135deg,#ffe0e9,#d987a4);color:#4d1930}
+.tiny{color:#edc1d0}.lock-error{color:#ffd5e2}
+.spark{color:#f0a9c1;text-shadow:0 0 15px #ed8caf}
+/* Patiler ve minik kedi siluetleri dekor olarak her bölümde belirir */
+.hero:before{content:"🐈";font-size:30px;opacity:.8;filter:drop-shadow(0 0 12px #f1a9c0)}
+.hero:after{content:"🐾";font-size:25px;color:#f1a9c0;opacity:.8}
+.section .number:after{content:"  ♡  🐾";font-size:13px;letter-spacing:1px}
+.end:after{content:"🐈‍⬛　♡　🐾";display:block;margin-top:28px;font-size:25px;letter-spacing:7px;opacity:.9}
+@media(prefers-reduced-motion:reduce){.hero:before,.hero:after{animation:none}}
+
+
+.last-surprise{margin:34px auto 4px;display:flex;flex-direction:column;align-items:center;gap:8px;animation:softFloat 4s ease-in-out infinite}
+.cat-picture{width:min(210px,70vw);height:auto;filter:drop-shadow(0 12px 24px #e88eaa44)}
+.tiny-note{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#e4a6bb}
+.silly-note{font-family:Georgia,serif;font-size:clamp(24px,6vw,34px);font-style:italic;color:#ffd8e4;text-shadow:0 0 18px #d85d8a88;transform:rotate(-4deg)}
+@keyframes softFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+</style>
+</head>
+<body>
+<div id="lockscreen"><div class="lock-card"><div class="lock-heart">♥</div><div class="tiny">BORDO BİR GECE · AZRA’YA ÖZEL</div><h2>Minik bir sır<br>tatlı bir sürpriz</h2><p>Bu küçük dünya senin için hazırlandı<br>İçeri girmek için bizim küçük şifremizi yaz</p><input id="pass" type="password" placeholder="Küçük şifremiz" autocomplete="off" onkeydown="if(event.key==='Enter')unlockPage()"><button onclick="unlockPage()">Sürprizimi aç ♥</button><div class="lock-error" id="lockError"></div><div class="tiny">SENİN İÇİN · SEVGİYLE</div></div></div>
+<main class="wrap">
+<div class="top"><span>azra’nın küçük dünyası</span><span>♡ pati izleriyle sevgi</span></div>
+<header class="hero"><div class="eyebrow">bordo geceler · minik patiler · kocaman sevgi</div><h1>Azra’ya,<br>kalbimden</h1><div class="heart">♡　🐾　♡</div><p>Bu küçük köşe, sevdiğin renkler ve minik kediler kadar tatlı bir sürpriz olsun diye hazırlandı.</p><button class="btn" onclick="reveal(0)">Mektubunu aç</button><div class="scroll-note">AŞAĞIDA KÜÇÜK BİR DÜNYA VAR ↓</div></header>
+<section class="section" id="s0"><div class="number">01 · KELİMELERİM</div><h2>Sana söylemek istediklerim</h2><article class="letter" id="letter">aşkım benim yeni bir yıla daha seninle giriyor olmak benim için o kadar güzel ki anlatamam bu yılın bana verdiği en güzel şey sensin desem abartmış olmam sanırım hayatıma girdiğinden beri birçok şey değişti bazen sadece seninle konuşmak bile bütün günümün güzelleşmesine yetiyor sesini duymak mesajını görmek nasıl olduğunu bilmek bile beni mutlu ediyor belki her zaman bunu sana yeterince belli edemiyorum belki bazen saçmalıyorum bazen seni üzüyorum ama bilmeni istediğim bir şey var ki seni gerçekten çok seviyorum
+
+bu yeni yılda en çok istediğim şey senin mutlu olman yüzünün hep gülmesi ve kendini hiçbir zaman değersiz hissetmemen çünkü sen benim gözümde tahmin ettiğinden çok daha değerlisin bazen kendini yalnız hissedebilirsin bazen kimsenin seni anlamadığını düşünebilirsin ama ne olursa olsun seni dinlemek seni anlamaya çalışmak ve yanında olmak istiyorum her zaman her şeyin mükemmel olmasına gerek yok bazen kötü günlerimiz de olacak bazen anlaşamayacağız belki birbirimize kırılacağız ama ben en ufak zorlukta senden vazgeçmek yerine her şeyi birlikte aşabilmeyi istiyorum
+
+seninle daha yaşayacağımız o kadar çok şey var ki birlikte güleceğimiz saçma sapan şeylere saatlerce güleceğimiz birbirimizi özleyeceğimiz kavuşacağımız ve yıllar sonra dönüp baktığımızda iyi ki diyeceğimiz günlerimiz olsun istiyorum keşke şu an yanında olabilsem de yeni yıla sana sarılarak girebilsem ama şimdilik aramızdaki mesafeye rağmen kalbimin senin yanında olduğunu bilmeni istiyorum
+
+geçen yılın bütün güzelliklerini seninle yaşadığım gibi gelecek yılın da en güzel anılarında sen ol istiyorum hatta sadece bu yıl değil hayatımın ilerleyen yıllarında da yanımda olmanı diliyorum seninle büyümek değişmek birbirimizi tanımaya devam etmek ve her geçen gün birbirimizi daha çok sevmek istiyorum
+
+iyi ki hayatımdasın iyi ki seni tanımışım iyi ki yollarımız kesişmiş bazen düşünüyorum da seni tanımasaydım hayatımda neyin eksik kalacağını bile bilmiyordum ama şimdi o eksikliği seninle tamamlamış gibi hissediyorum
+
+yeni yıl sana hak ettiğin bütün güzellikleri getirsin aşkım umarım bu yıl birlikte daha çok güleriz daha az üzülürüz ve birbirimize daha çok sarılırız ne yaşarsak yaşayalım birbirimizin kıymetini bilmeyi hiç bırakmayalım seni dün sevdiğimden daha çok bugün seviyorum ve yarın bugünkünden de çok sevmek istiyorum
+
+mutlu yıllar sevgilim benim seni çok seviyorum ve bu yılın en güzel dileği yine sensin 💓<div class="sign">hep senin, ♡</div></article><p class="hint">Bu mektubu kendi sözlerinle değiştirmek için sayfadaki yazıyı düzenleyebilirsin.</p><button class="btn" onclick="reveal(1)">Anılarımıza geç →</button></section>
+<section class="section" id="s1"><div class="number">02 · BİZDEN KARELER　🐾</div><h2>Bizim küçük dünyamız</h2><p class="hint">Birlikte olduğunuz ya da sizi bir çift olarak anlatan fotoğrafları ekle ♡ Dikey fotoğraflar için özel 3:4 çerçeveler hazırladım</p><div class="gallery">
+<img class="photo" src="assets/ilk-karemiz.jpg" alt="Birbirine sarılan çift çizimi">
+<img class="photo" src="assets/bizden-kareler.jpg" alt="Birlikte sevimli çift çizimi">
+<img class="photo" src="assets/anahtarligimiz.jpg" alt="A harfli anahtarlık hatırası">
+<img class="photo" src="assets/sarilma-karemiz.jpg" alt="Birlikte sarılan çift illüstrasyonu">
+<img class="photo" src="assets/azra.jpg" alt="Bordo temalı portre illüstrasyonu">
+</div><button class="btn" onclick="reveal(2)">Şarkımıza geç →</button></section>
+<section class="section" id="s2"><div class="number">03 · BİZİM ŞARKIMIZ</div><h2>Her dinlediğimde sen</h2><div class="songbox"><div class="heart">♫</div><p>Buraya ikiniz için anlamı olan şarkının Spotify bağlantısını yapıştır. Şarkı bu sayfanın içinde açılacak.</p><input id="spotifyUrl" type="url" value="https://open.spotify.com/track/7xLfmCx9jcZNgzlIK7NupN" placeholder="https://open.spotify.com/track/..." aria-label="Spotify şarkı bağlantısı"><button class="btn" onclick="loadSong()">Şarkımızı ekle</button><iframe class="spotify" id="spotify" title="Spotify şarkı oynatıcı" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="eager"></iframe><p class="hint" id="songHint">Spotify oynatıcı açılmazsa aşağıdaki Spotify'da aç bağlantısını kullanabilirsin ♡</p><a id="spotifyFallback" class="btn secondary" href="#" target="_blank" rel="noopener noreferrer" style="display:none;text-decoration:none">Spotify'da aç ↗</a></div><button class="btn" onclick="reveal(3)">Sana dair birkaç şey →</button></section>
+<section class="section" id="s3"><div class="number">04 · SENDE SEVDİĞİM ŞEYLER</div><h2>Biraz da sen</h2><article class="letter">Gülüşünü seviyorum
+
+Bana bir şey anlatırken heyecanlanmanı seviyorum
+
+En sıradan anı bile güzelleştirebilmeni seviyorum
+
+Bazen çocuk gibi neşeli olmanı seviyorum
+
+Ve en çok da sen olduğun için seni seviyorum
+
+<div class="sign">daha sayamadığım binlercesi var ♡</div></article><p class="hint">Bu satırları dilediğin gibi kendine özel hale getirebilirsin.</p><button class="btn" onclick="reveal(4)">Son sayfayı aç →</button></section>
+<section class="section" id="s4"><div class="end"><div class="heart">♡</div><strong>İyi ki sen</strong><p>Bu sayfa biter ama sana söyleyeceklerim bitmez.</p><div style="font-size:25px;margin-top:25px">Seni seviyorum</div><p style="margin-top:35px;font-size:13px">Bugün · Yarın · Her zaman</p><div class="last-surprise"><svg class="cat-picture" viewBox="0 0 240 190" role="img" aria-label="Bordo fiyonklu sevimli kedi çizimi"><defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39202b"/><stop offset="1" stop-color="#120d14"/></linearGradient><linearGradient id="bow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb5c8"/><stop offset="1" stop-color="#9d3156"/></linearGradient></defs><ellipse cx="120" cy="166" rx="75" ry="10" fill="#e8a8bd" opacity=".18"/><path d="M54 91 Q26 72 34 43 Q61 53 76 72 M164 72 Q179 52 207 43 Q214 73 186 92" fill="url(#fur)" stroke="#d99bad" stroke-width="3"/><path d="M53 83 Q55 30 120 30 Q185 30 187 83 L178 139 Q120 174 62 139Z" fill="url(#fur)" stroke="#d99bad" stroke-width="3"/><path d="M77 93 Q91 82 103 94 M137 94 Q149 82 163 93" fill="none" stroke="#f6c8d6" stroke-width="5" stroke-linecap="round"/><ellipse cx="90" cy="105" rx="5" ry="7" fill="#f4b5c8"/><ellipse cx="150" cy="105" rx="5" ry="7" fill="#f4b5c8"/><path d="M115 116 Q120 122 125 116 Q120 130 115 116" fill="#d77b9a"/><path d="M120 128 Q111 140 101 130 M120 128 Q129 140 139 130" fill="none" stroke="#e9b3c4" stroke-width="2.5" stroke-linecap="round"/><path d="M103 53 Q88 35 76 48 Q77 66 111 69Z M137 53 Q152 35 164 48 Q163 66 129 69Z" fill="url(#bow)" stroke="#ffd5e1" stroke-width="2"/><circle cx="120" cy="58" r="9" fill="#d75e86" stroke="#ffd5e1" stroke-width="2"/><path d="M65 119 L22 111 M65 131 L22 135 M175 119 L218 111 M175 131 L218 135" stroke="#e9b3c4" stroke-width="2" stroke-linecap="round"/><path d="M193 146 Q223 150 215 121 Q210 108 198 116" fill="none" stroke="#39202b" stroke-width="12" stroke-linecap="round"/></svg><div class="tiny-note">ve son olarak...</div><div class="silly-note">eşeksin ♡</div></div></div></section>
+<div class="progress"><i id="bar"></i></div><p class="hint" id="saveStatus">Değişikliklerin bu tarayıcıda otomatik saklanır ♡</p><p class="hint">senin için, sevgiyle hazırlanmış küçük bir dünya ♡</p>
+</main><script>
+function unlockPage(){const value=document.getElementById('pass').value;if(value==='eşek'){const gate=document.getElementById('lockscreen');gate.classList.add('unlocked');setTimeout(()=>gate.remove(),950)}else{document.getElementById('lockError').textContent='Bir daha dene aşkım ♡';document.getElementById('pass').value='';}}
+let current=-1;function reveal(n){const s=document.getElementById('s'+n);s.classList.add('show');current=Math.max(current,n);document.getElementById('bar').style.width=((current+1)/5*100)+'%';setTimeout(()=>s.scrollIntoView({behavior:'smooth',block:'start'}),100)}
+// Sayfa açıldıktan sonra arka planda usulca süzülen minik kalpler
+const sparkLayer=document.createElement('div');sparkLayer.id='sparkles';document.body.appendChild(sparkLayer);
+function makeSpark(){const el=document.createElement('span');el.className='spark';el.textContent=Math.random()>.45?'♡':'✦';el.style.left=(Math.random()*100)+'%';el.style.fontSize=(10+Math.random()*17)+'px';el.style.animationDuration=(9+Math.random()*9)+'s';sparkLayer.appendChild(el);setTimeout(()=>el.remove(),19000)}
+setInterval(makeSpark,1250);for(let i=0;i<7;i++)setTimeout(makeSpark,i*420);
+// Bölümler ekrana geldikçe içerikler yumuşak biçimde belirginleşsin
+const sectionObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting&&entry.target.classList.contains('show'))entry.target.classList.add('in-view')})},{threshold:.16});document.querySelectorAll('.section').forEach(section=>sectionObserver.observe(section));
+const DB_NAME='azra-romantik-site',STORE='photos';
+function statusSave(message){const el=document.getElementById('saveStatus');if(el)el.textContent=message}
+function openPhotoDB(){return new Promise((resolve,reject)=>{if(!('indexedDB' in window)){reject(new Error('IndexedDB kullanılamıyor'));return}const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(STORE))req.result.createObjectStore(STORE)};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+async function storePhoto(index,blob){const db=await openPhotoDB();return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(blob,'photo-'+index);tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>{db.close();reject(tx.error)}})}
+async function restorePhotos(){try{const db=await openPhotoDB();const tx=db.transaction(STORE,'readonly');const store=tx.objectStore(STORE);document.querySelectorAll('.gallery .photo').forEach((box,i)=>{const req=store.get('photo-'+i);req.onsuccess=()=>{if(req.result){const img=document.createElement('img');img.src=URL.createObjectURL(req.result);box.appendChild(img);box.querySelector('span').style.display='none'}}});tx.oncomplete=()=>db.close()}catch(e){statusSave('Tarayıcı fotoğrafları kalıcı saklamayı desteklemiyor; site dosyasını ayrıca koru ♡')}}
+async function photo(input){if(!input.files||!input.files[0])return;const box=input.parentElement;const index=Array.from(document.querySelectorAll('.gallery .photo')).indexOf(box);let img=box.querySelector('img');if(!img){img=document.createElement('img');box.appendChild(img)}const file=input.files[0];img.src=URL.createObjectURL(file);box.querySelector('span').style.display='none';try{await storePhoto(index,file);statusSave('Fotoğraf kaydedildi bu cihazda ♡')}catch(e){statusSave('Fotoğraf eklendi ama kalıcı kaydedilemedi; dosyayı yeniden açınca tekrar eklemen gerekebilir ♡')}}
+
+function loadSong(){if(typeof window.pauseLoveMelody==='function')window.pauseLoveMelody();const raw=document.getElementById('spotifyUrl').value.trim();const match=raw.match(/(?:https?:\/\/)?(?:open\.)?spotify\.com\/(track|album|playlist|episode|show)\/([A-Za-z0-9]+)/);const hint=document.getElementById('songHint');const fallback=document.getElementById('spotifyFallback');if(!match){hint.textContent='Spotify bağlantısını tam olarak yapıştır. Örnek: https://open.spotify.com/track/…';fallback.style.display='none';return}const kind=match[1],id=match[2];const clean='https://open.spotify.com/'+kind+'/'+id;try{localStorage.setItem('azraSpotifyUrl',clean)}catch(e){}const frame=document.getElementById('spotify');frame.src='https://open.spotify.com/embed/'+kind+'/'+id+'?utm_source=generator';frame.style.display='block';fallback.href=clean;fallback.style.display='inline-block';hint.textContent='Oynatıcı yükleniyor… Spotify bazen geç açılabilir. Açılmazsa Spotify’da aç düğmesine dokun ♡';statusSave('Şarkı bağlantısı kaydedildi bu tarayıcıda ♡')}
+function restoreSong(){try{const saved=localStorage.getItem('azraSpotifyUrl')||'https://open.spotify.com/track/7xLfmCx9jcZNgzlIK7NupN';document.getElementById('spotifyUrl').value=saved;loadSong()}catch(e){statusSave('Tarayıcı kaydı kısıtlıyor olabilir; Spotify linkini ayrıca not et ♡')}}
+window.addEventListener('load',()=>{restorePhotos();restoreSong()});
+</script>
+<style>
+#loveMelodyBtn{position:fixed;right:16px;bottom:18px;z-index:9999;border:1px solid rgba(255,220,230,.7);border-radius:999px;padding:12px 17px;background:linear-gradient(135deg,#7c173d,#b64b70);color:#fff;font:600 13px Arial,sans-serif;letter-spacing:.2px;box-shadow:0 8px 24px #21081366;cursor:pointer}
+#loveMelodyBtn:active{transform:scale(.97)}
+</style>
+<button id="loveMelodyBtn" type="button" aria-label="Arka plan melodisini başlat">♫ Melodiyi başlat</button>
+<script>
+(()=>{
+  const button=document.getElementById('loveMelodyBtn');
+  if(!button)return;
+  let ctx=null, timer=null, playing=false, step=0, master=null;
+  const melody=[293.66,369.99,440,369.99,329.63,392,493.88,392,293.66,369.99,440,587.33,493.88,440,392,369.99];
+  const bass=[146.83,164.81,110,130.81];
+  function tone(freq,duration,when,volume,type){
+    const osc=ctx.createOscillator(), gain=ctx.createGain();
+    osc.type=type||'sine'; osc.frequency.setValueAtTime(freq,when);
+    gain.gain.setValueAtTime(0.0001,when);
+    gain.gain.exponentialRampToValueAtTime(volume,when+0.06);
+    gain.gain.exponentialRampToValueAtTime(0.0001,when+duration);
+    osc.connect(gain);gain.connect(master);
+    osc.start(when);osc.stop(when+duration+0.03);
+  }
+  function tick(){
+    if(!ctx||!playing)return;
+    const now=ctx.currentTime;
+    const note=melody[step%melody.length];
+    tone(note,0.48,now,0.075,'sine');
+    if(step%4===0){
+      const b=bass[(step/4)%bass.length];
+      tone(b,1.55,now,0.026,'triangle');
+      tone(b*1.5,1.35,now,0.012,'sine');
+    }
+    step++;
+  }
+  async function start(){
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){button.textContent='♫ Bu tarayıcı desteklemiyor';return}
+    if(!ctx){ctx=new AC();master=ctx.createGain();master.gain.value=0.52;master.connect(ctx.destination)}
+    await ctx.resume();
+    playing=true;step=0;tick();timer=window.setInterval(tick,460);
+    button.textContent='♫ Melodiyi durdur';
+  }
+  function stop(){
+    playing=false;if(timer)window.clearInterval(timer);timer=null;
+    button.textContent='♫ Melodiyi başlat';
+  }
+  window.pauseLoveMelody=stop;
+  button.addEventListener('click',()=>{if(playing)stop();else start().catch(()=>{button.textContent='♫ Tekrar dokunarak başlat'})});
+})();
+</script>
+</body></html>
